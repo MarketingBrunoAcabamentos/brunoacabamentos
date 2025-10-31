@@ -1,0 +1,14 @@
+{
+  "products": [
+    {
+      "id": "7894583960355-00002",
+      "name": "Acabamento para Registro Quadrado em Metal Cromado",
+      "description": "Acabamento de registro em metal resistente, compatível com registros padrão Deca (16 estrias). Possui canopla interna em ABS apenas para encaixe técnico. Ideal para substituir acabamentos antigos de forma prática e durável.",
+      "price": "79.90",
+      "currency": "BRL",
+      "availability": "in_stock",
+      "link": "https://brunoacabamentos.com.br/produtos/acabamento-para-registro-modelo-quadrado-em-metal-1-2-ou-3-4-cromado/",
+      "image_link": "https://cdn.awsli.com.br/0000/0000/0000/products/12345-large.jpg"
+    }
+  ]
+}
